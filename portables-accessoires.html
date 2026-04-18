@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Référencement SEO Automatisé -->
+    <meta name="description" content="Découvrez nos offres en PC Portables, écrans, composants et accessoires en magasin à Pins-Justaret.">
+    <link rel="canonical" href="https://www.clinitech-pc.fr/portables-accessoires.html">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Portables & Accessoires - Clinitech PC">
+    <meta property="og:description" content="Découvrez nos offres en PC Portables, écrans, composants et accessoires en magasin à Pins-Justaret.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.clinitech-pc.fr/portables-accessoires.html">
+    <title>Portables & Accessoires - Clinitech PC</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link rel="stylesheet" href="global.css?v=1">
+    <style>
+        
+        
+        
+
+        /* Fond animé */
+        
+        
+        
+        
+        
+        
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 120px 20px 80px; position: relative; z-index: 10; }
+
+        /* Fil d'Ariane */
+        
+        
+        
+
+        /* Hero */
+        .hero { text-align: center; margin-bottom: 80px; }
+        .hero-badge {
+            display: inline-flex; align-items: center; gap: 8px;
+            background: rgba(236, 72, 153, 0.1); border: 1px solid rgba(236, 72, 153, 0.3);
+            color: #f472b6; font-size: 0.8rem; font-weight: 600; letter-spacing: 1px;
+            text-transform: uppercase; padding: 6px 14px; border-radius: 20px; margin-bottom: 24px;
+        }
+        h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: clamp(2.2rem, 5vw, 3.5rem);
+            background: linear-gradient(135deg, #ec4899, #8b5cf6, #3b82f6);
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            margin-bottom: 20px; line-height: 1.2;
+        }
+        .hero p {
+            color: var(--text-light); font-size: 1.1rem; line-height: 1.8;
+            max-width: 700px; margin: 0 auto;
+        }
+
+        /* Séparateur section */
+        .section-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.8rem; font-weight: 700;
+            color: white; margin-bottom: 8px;
+            display: flex; align-items: center; gap: 14px;
+        }
+        .section-title i { font-size: 1.4rem; }
+        .section-subtitle { color: var(--text-light); font-size: 0.95rem; margin-bottom: 36px; }
+        .section-divider { width: 50px; height: 3px; border-radius: 2px; margin-bottom: 10px; }
+
+        /* Section portables */
+        .section { margin-bottom: 80px; }
+
+        /* Carte portable */
+        .laptop-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+        .laptop-card {
+            background: rgba(15, 20, 35, 0.7);
+            border: 1px solid var(--card-border);
+            border-radius: 16px; padding: 28px;
+            transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+            position: relative; overflow: hidden;
+        }
+        .laptop-card::before {
+            content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+            background: linear-gradient(90deg, #ec4899, #8b5cf6);
+            opacity: 0; transition: opacity 0.3s;
+        }
+        .laptop-card:hover { transform: translateY(-6px); border-color: rgba(236,72,153,0.3); box-shadow: 0 20px 40px rgba(0,0,0,0.4); }
+        .laptop-card:hover::before { opacity: 1; }
+        .laptop-card-icon {
+            width: 52px; height: 52px; border-radius: 12px;
+            background: rgba(236,72,153,0.1); border: 1px solid rgba(236,72,153,0.2);
+            display: flex; align-items: center; justify-content: center;
+            margin-bottom: 18px;
+        }
+        .laptop-card-icon i { color: #f472b6; font-size: 1.4rem; }
+        .laptop-card h3 { font-family: 'Poppins', sans-serif; font-size: 1.1rem; font-weight: 600; color: white; margin-bottom: 8px; }
+        .laptop-card p { color: var(--text-light); font-size: 0.9rem; line-height: 1.6; margin-bottom: 16px; }
+        .laptop-card .tag {
+            display: inline-block; background: rgba(236,72,153,0.1); border: 1px solid rgba(236,72,153,0.2);
+            color: #f472b6; font-size: 0.75rem; font-weight: 600;
+            padding: 3px 10px; border-radius: 20px;
+        }
+
+        /* Grille accessoires */
+        .accessories-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+        .accessory-item {
+            background: rgba(15, 20, 35, 0.6);
+            border: 1px solid var(--card-border);
+            border-radius: 14px; padding: 24px 20px;
+            display: flex; flex-direction: column; align-items: center; text-align: center;
+            transition: transform 0.3s, border-color 0.3s;
+        }
+        .accessory-item:hover { transform: translateY(-4px); border-color: rgba(99,102,241,0.4); }
+        .accessory-icon {
+            width: 56px; height: 56px; border-radius: 14px;
+            background: rgba(99,102,241,0.1); border: 1px solid rgba(99,102,241,0.2);
+            display: flex; align-items: center; justify-content: center; margin-bottom: 14px;
+            transition: background 0.3s;
+        }
+        .accessory-item:hover .accessory-icon { background: rgba(99,102,241,0.2); }
+        .accessory-icon i { color: #818cf8; font-size: 1.5rem; }
+        .accessory-item h4 { font-family: 'Poppins', sans-serif; font-size: 0.95rem; font-weight: 600; color: white; margin-bottom: 6px; }
+        .accessory-item p { color: var(--text-light); font-size: 0.82rem; line-height: 1.5; }
+
+        /* Bloc devis */
+        .devis-block {
+            background: linear-gradient(135deg, rgba(236,72,153,0.08), rgba(99,102,241,0.08));
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 20px; padding: 48px 40px;
+            text-align: center; margin-top: 16px;
+        }
+        .devis-block h2 { font-family: 'Poppins', sans-serif; font-size: 1.8rem; color: white; margin-bottom: 12px; }
+        .devis-block p { color: var(--text-light); font-size: 1rem; line-height: 1.7; max-width: 600px; margin: 0 auto 28px; }
+        .btn-devis {
+            display: inline-flex; align-items: center; gap: 10px;
+            background: linear-gradient(135deg, #ec4899, #8b5cf6);
+            color: white; text-decoration: none; font-weight: 700;
+            padding: 14px 36px; border-radius: 30px;
+            transition: transform 0.3s, box-shadow 0.3s; font-family: 'Poppins', sans-serif;
+        }
+        .btn-devis:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(236,72,153,0.35); }
+
+        /* Info garantie */
+        .garanties { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; margin-top: 40px; }
+        .garantie-item { display: flex; align-items: center; gap: 10px; color: var(--text-light); font-size: 0.9rem; }
+        .garantie-item i { color: #4ade80; font-size: 1rem; }
+
+        
+        
+
+        @media (max-width: 768px) {
+            .container { padding: 100px 16px 60px; }
+            .devis-block { padding: 32px 20px; }
+            .laptop-grid, .accessories-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <mon-menu></mon-menu>
+
+    <div class="ambient-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <div class="container">
+
+        <!-- Fil d'Ariane -->
+        <nav class="breadcrumb">
+            <a href="index.html"><i class="fa-solid fa-home"></i> Accueil</a>
+            <i class="fa-solid fa-chevron-right" style="font-size:0.7rem; opacity:0.4;"></i>
+            <a href="produits.html">Nos Produits</a>
+            <i class="fa-solid fa-chevron-right" style="font-size:0.7rem; opacity:0.4;"></i>
+            <span>Portables & Accessoires</span>
+        </nav>
+
+        <!-- Hero -->
+        <div class="hero">
+            <div class="hero-badge"><i class="fa-solid fa-laptop"></i> Mobilité & Équipement</div>
+            <h1>Portables & Accessoires</h1>
+            <p>Découvrez notre sélection de PC portables disponibles selon les arrivages, ainsi que notre gamme complète de périphériques et composants pour équiper votre poste de travail.</p>
+        </div>
+
+        <!-- SECTION PC PORTABLES -->
+        <div class="section">
+            <div class="section-divider" style="background: linear-gradient(90deg, #ec4899, #f472b6);"></div>
+            <h2 class="section-title" style="color: #f472b6;"><i class="fa-solid fa-laptop"></i> PC Portables</h2>
+            <p class="section-subtitle">Sélection disponible selon les arrivages — Contactez-nous pour connaître les modèles en stock.</p>
+
+            <div class="laptop-grid">
+                <div class="laptop-card">
+                    <div class="laptop-card-icon"><i class="fa-solid fa-briefcase"></i></div>
+                    <h3>PC Portable Professionnel</h3>
+                    <p>Robustesse, autonomie et performance pour vos déplacements professionnels. Idéal pour les applications métier et le travail en mobilité.</p>
+                    <span class="tag">Sur devis</span>
+                </div>
+                <div class="laptop-card">
+                    <div class="laptop-card-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <h3>PC Portable Étudiant</h3>
+                    <p>Léger, polyvalent et abordable. Parfait pour les cours, les devoirs et la navigation web au quotidien.</p>
+                    <span class="tag">Sur devis</span>
+                </div>
+                <div class="laptop-card">
+                    <div class="laptop-card-icon"><i class="fa-solid fa-gamepad"></i></div>
+                    <h3>PC Portable Gamer</h3>
+                    <p>Carte graphique dédiée, écran haute fréquence et processeur puissant pour ne rien sacrifier en mobilité.</p>
+                    <span class="tag">Sur devis</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECTION ÉCRANS -->
+        <div class="section">
+            <div class="section-divider" style="background: linear-gradient(90deg, #6366f1, #818cf8);"></div>
+            <h2 class="section-title" style="color: #818cf8;"><i class="fa-solid fa-desktop"></i> Écrans & Moniteurs</h2>
+            <p class="section-subtitle">Du moniteur bureautique à l'écran gamer haute fréquence, trouvez le modèle adapté à votre usage.</p>
+
+            <div class="accessories-grid">
+                <div class="accessory-item">
+                    <div class="accessory-icon"><i class="fa-solid fa-desktop"></i></div>
+                    <h4>Écran Bureautique</h4>
+                    <p>Full HD 23" à 27", IPS, réglable en hauteur — confort optimal au bureau.</p>
+                </div>
+                <div class="accessory-item">
+                    <div class="accessory-icon"><i class="fa-solid fa-expand"></i></div>
+                    <h4>Écran Gamer</h4>
+                    <p>144 Hz à 165 Hz, QHD ou 4K, temps de réponse 1ms — pour les joueurs exigeants.</p>
+                </div>
+                <div class="accessory-item">
+                    <div class="accessory-icon"><i class="fa-solid fa-panorama"></i></div>
+                    <h4>Écran Incurvé</h4>
+                    <p>Immersion totale avec les formats 32" incurvés, idéaux pour le multimédia et le gaming.</p>
+                </div>
+                <div class="accessory-item">
+                    <div class="accessory-icon"><i class="fa-solid fa-table-columns"></i></div>
+                    <h4>Double Écran</h4>
+                    <p>Configuration multi-écrans pour les professionnels et créateurs — productivité maximale.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECTION PÉRIPHÉRIQUES -->
+        <div class="section">
+            <div class="section-divider" style="background: linear-gradient(90deg, #3b82f6, #60a5fa);"></div>
+            <h2 class="section-title" style="color: #60a5fa;"><i class="fa-solid fa-computer-mouse"></i> Périphériques</h2>
+            <p class="section-subtitle">Claviers, souris, casques et accessoires pour compléter votre équipement.</p>
+
+            <div class="accessories-grid">
+                <div class="accessory-item">
+                    <div class="accessory-icon" style="background: rgba(59,130,246,0.1); border-color: rgba(59,130,246,0.2);">
+                        <i class="fa-solid fa-keyboard" style="color: #60a5fa;"></i>
+                    </div>
+                    <h4>Claviers</h4>
+                    <p>Sans fil, mécanique, compact ou ergonomique — pour tous les usages et budgets.</p>
+                </div>
+                <div class="accessory-item">
+                    <div class="accessory-icon" style="background: rgba(59,130,246,0.1); border-color: rgba(59,130,246,0.2);">
+                        <i class="fa-solid fa-computer-mouse" style="color: #60a5fa;"></i>
+                    </div>
+                    <h4>Souris</h4>
+                    <p>Optique, laser, sans fil ou gaming avec DPI réglable — précision garantie.</p>
+                </div>
+                <div class="accessory-item">
+                    <div class="accessory-icon" style="background: rgba(59,130,246,0.1); border-color: rgba(59,130,246,0.2);">
+                        <i class="fa-solid fa-headset" style="color: #60a5fa;"></i>
+                    </div>
+                    <h4>Casques & Audio</h4>
+                    <p>Casques gaming, micro-casques pour visioconférence et enceintes de bureau.</p>
+                </div>
+                <div class="accessory-item">
+                    <div class="accessory-icon" style="background: rgba(59,130,246,0.1); border-color: rgba(59,130,246,0.2);">
+                        <i class="fa-solid fa-usb" style="color: #60a5fa;"></i>
+                    </div>
+                    <h4>Hubs & Câbles</h4>
+                    <p>Hubs USB, câbles HDMI, adaptateurs et accessoires de connectique.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECTION COMPOSANTS -->
+        <div class="section">
+            <div class="section-divider" style="background: linear-gradient(90deg, #10b981, #34d399);"></div>
+            <h2 class="section-title" style="color: #34d399;"><i class="fa-solid fa-microchip"></i> Composants</h2>
+            <p class="section-subtitle">Mémoire RAM, stockage SSD, cartes graphiques et composants pour mettre à niveau votre PC.</p>
+
+            <div class="accessories-grid">
+                <div class="accessory-item">
+                    <div class="accessory-icon" style="background: rgba(16,185,129,0.1); border-color: rgba(16,185,129,0.2);">
+                        <i class="fa-solid fa-memory" style="color: #34d399;"></i>
+                    </div>
+                    <h4>Mémoire RAM</h4>
+                    <p>DDR4 et DDR5, 8 Go à 64 Go — boostez les performances de votre machine.</p>
+                </div>
+                <div class="accessory-item">
+                    <div class="accessory-icon" style="background: rgba(16,185,129,0.1); border-color: rgba(16,185,129,0.2);">
+                        <i class="fa-solid fa-hard-drive" style="color: #34d399;"></i>
+                    </div>
+                    <h4>SSD & Stockage</h4>
+                    <p>SSD NVMe M.2, SSD SATA et disques durs pour augmenter votre capacité de stockage.</p>
+                </div>
+                <div class="accessory-item">
+                    <div class="accessory-icon" style="background: rgba(16,185,129,0.1); border-color: rgba(16,185,129,0.2);">
+                        <i class="fa-solid fa-display" style="color: #34d399;"></i>
+                    </div>
+                    <h4>Cartes Graphiques</h4>
+                    <p>NVIDIA GeForce RTX — améliorez vos performances graphiques pour le gaming ou la création.</p>
+                </div>
+                <div class="accessory-item">
+                    <div class="accessory-icon" style="background: rgba(16,185,129,0.1); border-color: rgba(16,185,129,0.2);">
+                        <i class="fa-solid fa-plug" style="color: #34d399;"></i>
+                    </div>
+                    <h4>Alimentation & Boîtiers</h4>
+                    <p>Alimentations certifiées 80+, boîtiers ATX et accessoires de montage.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- BLOC DEVIS -->
+        <div class="devis-block">
+            <h2>Disponibilité & Tarifs sur Devis</h2>
+            <p>Nos stocks de PC portables et accessoires varient selon les arrivages. Contactez-nous pour connaître les disponibilités actuelles, obtenir un devis personnalisé ou nous soumettre une demande spécifique.</p>
+            <a href="index.html#devis" class="btn-devis">
+                <i class="fa-solid fa-envelope"></i> Nous contacter pour un devis
+            </a>
+            <div class="garanties">
+                <div class="garantie-item"><i class="fa-solid fa-check-circle"></i> Conseil personnalisé</div>
+                <div class="garantie-item"><i class="fa-solid fa-check-circle"></i> Produits sélectionnés</div>
+                <div class="garantie-item"><i class="fa-solid fa-check-circle"></i> Installation incluse</div>
+                <div class="garantie-item"><i class="fa-solid fa-check-circle"></i> Garantie constructeur</div>
+            </div>
+        </div>
+
+        <a href="produits.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Retour à nos produits</a>
+
+    </div>
+
+    <mon-footer></mon-footer>
+    <script src="menu.js"></script>
+    <script src="footer.js"></script>
+</body>
+</html>

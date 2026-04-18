@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Référencement SEO Automatisé -->
+    <meta name="description" content="Découvrez nos gammes de Produits et Stations PC assemblés sur-mesure par Clinitech PC à Pins-Justaret. Pour la bureautique, le jeu ou le montage pro.">
+    <link rel="canonical" href="https://www.clinitech-pc.fr/produits.html">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Nos Produits & Stations - Clinitech PC">
+    <meta property="og:description" content="Découvrez nos gammes de Produits et Stations PC assemblés sur-mesure par Clinitech PC à Pins-Justaret. Pour la bureautique, le jeu ou le montage pro.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.clinitech-pc.fr/produits.html">
+    <title>Nos Produits & Stations - Clinitech PC</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+    <!-- Bibliothèque d'icônes FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link rel="stylesheet" href="global.css?v=1">
+    <style>
+        
+        
+        
+        /* --- FOND ANIMÉ AMBIANT --- */
+        
+        
+        
+        
+        
+
+        
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+            position: relative;
+            z-index: 10;
+        }
+        h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 3.5rem;
+            color: white;
+            text-align: center;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            background: linear-gradient(90deg, #3b82f6, #8b5cf6, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 10px 30px rgba(59, 130, 246, 0.2);
+        }
+        .intro-text {
+            font-size: 1.15rem;
+            color: var(--text-light);
+            line-height: 1.8;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 60px;
+        }
+        
+        /* --- GRILLE & CARTES HOLOGRAPHIQUES --- */
+        .creative-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+        }
+        .card-wrapper {
+            position: relative;
+            background: rgba(30, 41, 59, 0.3);
+            border-radius: 20px;
+            padding: 2px;
+            overflow: hidden;
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s ease;
+            cursor: pointer;
+        }
+        
+        /* Bordure rotative effet néon */
+        .card-wrapper::before {
+            content: '';
+            position: absolute;
+            top: 50%; left: 50%;
+            width: 200%; height: 200%;
+            background: conic-gradient(from 0deg, transparent 70%, var(--card-color) 100%);
+            transform: translate(-50%, -50%) rotate(0deg);
+            animation: spinBorder 3s linear infinite;
+            opacity: 0;
+            transition: 0.4s;
+        }
+        @keyframes spinBorder {
+            100% { transform: translate(-50%, -50%) rotate(360deg); }
+        }
+        .card-wrapper:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5), 0 0 20px rgba(var(--card-rgb), 0.3);
+        }
+        .card-wrapper:hover::before {
+            opacity: 1;
+        }
+
+        /* Intérieur de la carte */
+        .holo-card {
+            background: #0b1120;
+            border-radius: 18px;
+            padding: 40px 20px;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+        .holo-card::after {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: radial-gradient(circle at top, var(--card-color) 0%, transparent 60%);
+            opacity: 0.05;
+            transition: 0.4s;
+            border-radius: 18px;
+            pointer-events: none;
+        }
+        .card-wrapper:hover .holo-card::after {
+            opacity: 0.15;
+        }
+
+        /* Pastille et Icône */
+        .card-icon-wrapper {
+            width: 80px; height: 80px;
+            margin-bottom: 25px;
+            border-radius: 20px;
+            background: #1e293b;
+            display: flex; justify-content: center; align-items: center;
+            box-shadow: inset 0 0 10px rgba(0,0,0,0.5);
+            transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            transform: rotate(-10deg);
+        }
+        .card-wrapper:hover .card-icon-wrapper {
+            transform: rotate(0deg) scale(1.1);
+            background: var(--card-color);
+            box-shadow: 0 0 25px var(--card-color);
+        }
+        .card-icon-wrapper i {
+            font-size: 2.2rem;
+            color: var(--card-color);
+            transition: 0.4s;
+        }
+        .card-wrapper:hover .card-icon-wrapper i {
+            color: white;
+            text-shadow: 0 0 10px rgba(255,255,255,0.8);
+        }
+        
+        /* Textes */
+        .holo-card h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.5rem;
+            color: white;
+            margin-bottom: 15px;
+        }
+        .holo-card p {
+            color: #94a3b8;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        
+        /* --- COULEURS UNIQUES POUR CHAQUE CARTE --- */
+        .color-internet { --card-color: #0ea5e9; --card-rgb: 14, 165, 233; }
+        .color-familial { --card-color: #22c55e; --card-rgb: 34, 197, 94; }
+        .color-pro { --card-color: #3b82f6; --card-rgb: 59, 130, 246; }
+        .color-media { --card-color: #a855f7; --card-rgb: 168, 85, 247; }
+        .color-gamer { --card-color: #ef4444; --card-rgb: 239, 68, 68; }
+        .color-extreme { --card-color: #f97316; --card-rgb: 249, 115, 22; }
+        .color-ultimate { --card-color: #eab308; --card-rgb: 234, 179, 8; }
+        .color-laptop { --card-color: #ec4899; --card-rgb: 236, 72, 153; }
+        .color-autres { --card-color: #94a3b8; --card-rgb: 148, 163, 184; }
+
+        
+        
+
+        /* --- RESPONSIVE MOBILE --- */
+        @media (max-width: 768px) {
+            .container { padding: 100px 15px 40px; margin-top: 20px; }
+            h1 { font-size: 2.2rem; }
+            .creative-grid { grid-template-columns: 1fr; gap: 20px; }
+            .card-wrapper::before { animation: none; opacity: 1; } /* Fallback visuel mobile */
+        }
+
+        /* --- FIL D'ARIANE --- */
+        
+        
+        
+        
+    </style>
+</head>
+<body>
+    <mon-menu></mon-menu>
+
+    <!-- Fond animé avec orbes -->
+    <div class="ambient-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <div class="container">
+        <nav class="breadcrumb">
+            <a href="index.html"><i class="fa-solid fa-home"></i> Accueil</a>
+            <i class="fa-solid fa-chevron-right"></i>
+            <span>Nos Produits</span>
+        </nav>
+
+        <h1>Nos Gammes de Produits</h1>
+        <p class="intro-text">Découvrez notre catalogue complet d'ordinateurs assemblés et configurés par nos soins. Chaque machine est soigneusement pensée pour répondre à vos besoins spécifiques, de la bureautique simple aux performances extrêmes.</p>
+        
+        <div class="creative-grid">
+            
+            <a href="internet-station.html" style="text-decoration:none; display:block; color:inherit;" class="card-wrapper color-internet">
+                <div class="holo-card">
+                    <div class="card-icon-wrapper"><i class="fa-solid fa-globe"></i></div>
+                    <h3>Internet Station</h3>
+                    <p>Idéal pour la navigation web, les e-mails et la bureautique légère.</p>
+                </div>
+            </a>
+            
+            <a href="familiale-station.html" style="text-decoration:none; display:block; color:inherit;" class="card-wrapper color-familial">
+                <div class="holo-card">
+                    <div class="card-icon-wrapper"><i class="fa-solid fa-house-user"></i></div>
+                    <h3>Familial Station</h3>
+                    <p>Le PC polyvalent par excellence pour toute la famille et les devoirs.</p>
+                </div>
+            </a>
+            
+            <a href="pro-station.html" style="text-decoration:none; display:block; color:inherit;" class="card-wrapper color-pro">
+                <div class="holo-card">
+                    <div class="card-icon-wrapper"><i class="fa-solid fa-briefcase"></i></div>
+                    <h3>Pro Station</h3>
+                    <p>Fiabilité et fluidité pour vos logiciels et activités professionnelles.</p>
+                </div>
+            </a>
+            
+            <a href="multimedia-station.html" style="text-decoration:none; display:block; color:inherit;" class="card-wrapper color-media">
+                <div class="holo-card">
+                    <div class="card-icon-wrapper"><i class="fa-solid fa-photo-film"></i></div>
+                    <h3>Multimédia Station</h3>
+                    <p>Conçu pour le divertissement, la retouche photo et le montage vidéo.</p>
+                </div>
+            </a>
+            
+            <a href="gamer-station.html" style="text-decoration:none; display:block; color:inherit;" class="card-wrapper color-gamer">
+                <div class="holo-card">
+                    <div class="card-icon-wrapper"><i class="fa-solid fa-gamepad"></i></div>
+                    <h3>Gamer Station</h3>
+                    <p>Plongez au cœur de vos jeux avec des graphismes fluides et puissants.</p>
+                </div>
+            </a>
+            
+            <a href="xtrem-station.html" style="text-decoration:none; display:block; color:inherit;" class="card-wrapper color-extreme">
+                <div class="holo-card">
+                    <div class="card-icon-wrapper"><i class="fa-solid fa-bolt"></i></div>
+                    <h3>Extrême Station</h3>
+                    <p>Des performances hors normes pour les joueurs les plus exigeants.</p>
+                </div>
+            </a>
+            
+            <a href="ultimate-station.html" style="text-decoration:none; display:block; color:inherit;" class="card-wrapper color-ultimate">
+                <div class="holo-card">
+                    <div class="card-icon-wrapper"><i class="fa-solid fa-crown"></i></div>
+                    <h3>Ultimate Station</h3>
+                    <p>La machine ultime, sans aucun compromis. Puissance absolue et design.</p>
+                </div>
+            </a>
+            
+            <a href="portables-accessoires.html" style="text-decoration:none; display:block; color:inherit;" class="card-wrapper color-laptop">
+                <div class="holo-card">
+                    <div class="card-icon-wrapper"><i class="fa-solid fa-laptop"></i></div>
+                    <h3>Portables & Accessoires</h3>
+                    <p>PC portables selon arrivages, écrans, claviers, souris et accessoires informatiques.</p>
+                </div>
+            </a>
+        </div>
+        <a href="index.html" class="back-link">← Retour à l'accueil</a>
+    </div>
+
+    <mon-footer></mon-footer>
+    <script src="menu.js"></script>
+    <script src="footer.js"></script>
+    <script src="pricing.js?v=2"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => renderProductsInCards());
+    </script>
+</body>
+</html>

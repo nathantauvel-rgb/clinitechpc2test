@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Référencement SEO Automatisé -->
+    <meta name="description" content="Solutions informatiques expertes pour les pros. Maintenance, réseaux, et interventions rapides sur site pour garantir la continuité de votre entreprise.">
+    <link rel="canonical" href="https://www.clinitech-pc.fr/assistance-professionnels.html">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Assistance Informatique pour Professionnels - Clinitech PC">
+    <meta property="og:description" content="Solutions informatiques expertes pour les pros. Maintenance, réseaux, et interventions rapides sur site pour garantir la continuité de votre entreprise.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.clinitech-pc.fr/assistance-professionnels.html">
+    <title>Assistance Informatique pour Professionnels - Clinitech PC</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link rel="stylesheet" href="global.css?v=1">
+    <style>
+        
+        
+        
+        /* --- FOND ANIMÉ AMBIANT --- */
+        
+        
+        
+        
+        
+        
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 12px;
+            padding: 50px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+            position: relative;
+            z-index: 10;
+        }
+        h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2.5rem;
+            color: white;
+            margin-bottom: 20px;
+            text-align: center;
+            background: linear-gradient(90deg, #3b82f6, #6366f1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        h2 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.8rem;
+            color: var(--tech-primary);
+            margin-top: 50px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid rgba(59, 130, 246, 0.2);
+            padding-bottom: 10px;
+        }
+        p {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            margin-bottom: 15px;
+        }
+        .highlight-box {
+            background: rgba(239, 68, 68, 0.05);
+            border-left: 4px solid var(--warning-color);
+            padding: 20px;
+            margin: 30px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .highlight-box p { margin: 0; color: white; font-size: 1.15rem; }
+        .highlight-box strong { color: var(--warning-color); }
+        
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        .service-card {
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 35px 25px;
+            border-radius: 16px;
+            transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+        .service-card:hover {
+            border-color: var(--tech-primary);
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(59, 130, 246, 0.2);
+        }
+        .service-card::before {
+            content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+            background: radial-gradient(circle at top right, rgba(59, 130, 246, 0.15) 0%, transparent 60%);
+            opacity: 0; transition: 0.4s; z-index: -1;
+        }
+        .service-card:hover::before { opacity: 1; }
+        .service-card i {
+            font-size: 2.5rem;
+            background: linear-gradient(135deg, var(--tech-primary), #0ea5e9);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 15px;
+            display: inline-block;
+            transition: 0.4s;
+        }
+        .service-card:hover i {
+            transform: scale(1.1) translateY(-5px);
+            filter: drop-shadow(0 5px 15px rgba(59, 130, 246, 0.4));
+        }
+        .service-card h3 {
+            font-size: 1.3rem;
+            color: white;
+            font-family: 'Poppins', sans-serif;
+            margin-bottom: 10px;
+        }
+        .service-card p { font-size: 1rem; margin: 0; }
+        
+        .cta-section {
+            text-align: center;
+            margin-top: 60px;
+            padding: 40px 30px;
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(99, 102, 241, 0.1));
+            border-radius: 12px;
+            border: 1px solid var(--tech-primary);
+        }
+        .btn-primary {
+            display: inline-block;
+            background: linear-gradient(90deg, var(--tech-primary), var(--tech-secondary));
+            color: white;
+            text-decoration: none;
+            padding: 15px 35px;
+            font-size: 1.1rem;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            border-radius: 6px;
+            margin-top: 20px;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+        }
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(59, 130, 246, 0.5);
+        }
+        
+        
+
+        /* --- RESPONSIVE MOBILE --- */
+        @media (max-width: 768px) {
+            
+            .container { padding: 30px 20px; }
+            h1 { font-size: 1.8rem; }
+            h2 { font-size: 1.5rem; }
+            .grid-3 { grid-template-columns: 1fr; }
+            .btn-primary { padding: 12px 20px; font-size: 1rem; }
+            .highlight-box { border-radius: 8px; border-left: none; border-top: 4px solid var(--warning-color); }
+        }
+
+        /* --- FIL D'ARIANE --- */
+        
+        
+        
+        
+    </style>
+</head>
+<body>
+    <mon-menu></mon-menu>
+
+    <!-- Fond animé avec orbes -->
+    <div class="ambient-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <div class="container">
+        <nav class="breadcrumb">
+            <a href="index.html"><i class="fa-solid fa-home"></i> Accueil</a>
+            <i class="fa-solid fa-chevron-right"></i>
+            <span>Assistance Professionnels</span>
+        </nav>
+
+        <h1>Votre partenaire informatique de confiance</h1>
+        <p style="text-align: center; font-size: 1.2rem; max-width: 800px; margin: 0 auto;">Concentrez-vous sur votre métier, nous sécurisons et optimisons le moteur de votre activité.</p>
+
+        <div class="highlight-box">
+            <p><strong>L'informatique ne doit pas être un centre de coût ou de stress.</strong> Une panne serveur, une perte de données ou un réseau défaillant, c'est une perte directe de chiffre d'affaires, du personnel à l'arrêt et des clients insatisfaits. L'urgence et la sécurité sont au cœur de nos priorités.</p>
+        </div>
+
+        <h2>Une expertise complète au service de votre TPE / PME</h2>
+        <p>Parce que chaque entreprise a des besoins uniques, Clinitech PC vous accompagne de la conception de votre infrastructure jusqu'à sa maintenance quotidienne. Nous anticipons les pannes et sécurisons votre outil de production.</p>
+
+        <div class="grid-3">
+            <div class="service-card">
+                <i class="fa-solid fa-user-tie"></i>
+                <h3>Conseil & Diagnostic</h3>
+                <p>Audit complet de votre infrastructure actuelle. Nous identifions les failles de sécurité, les goulots d'étranglement et vous conseillons les meilleures solutions pour gagner en productivité.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-server"></i>
+                <h3>Maintenance de Parcs</h3>
+                <p>Contrats de maintenance proactifs. Nous gérons vos postes de travail, serveurs et réseaux pour garantir une disponibilité maximale et éviter les interruptions de service coûteuses.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-laptop-code"></i>
+                <h3>Vente Matériel & Logiciel</h3>
+                <p>Fourniture de stations de travail fiables, serveurs, périphériques professionnels et licences logicielles (Microsoft 365, antivirus professionnels, suites bureautiques).</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h3>Récupération de Données</h3>
+                <p>Intervention d'urgence en cas de crash disque ou cyberattaque (Ransomware). Sécurisation, extraction et mise en place de sauvegardes automatisées (NAS, Cloud).</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-video"></i>
+                <h3>Vidéosurveillance</h3>
+                <p>Installation et configuration de systèmes de caméras IP pour sécuriser vos locaux, entrepôts ou boutiques, avec accès à distance sécurisé depuis votre smartphone.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-chalkboard-user"></i>
+                <h3>Formation Utilisateur</h3>
+                <p>Accompagnement de vos collaborateurs sur les bonnes pratiques de cybersécurité (phishing, gestion des mots de passe) et la prise en main de leurs nouveaux outils.</p>
+            </div>
+        </div>
+
+        <h2>Pourquoi externaliser votre informatique chez Clinitech PC ?</h2>
+        <p><strong>Réactivité immédiate :</strong> En cas de panne critique bloquant votre activité, nous intervenons en priorité (télémaintenance ou déplacement sur site).<br>
+        <strong>Un interlocuteur unique :</strong> Fini les renvois de balle entre le fournisseur internet, le vendeur de logiciel et le fabricant de matériel. Nous gérons tout de A à Z.</p>
+
+        <div class="cta-section">
+            <h3 style="color: white; font-family: 'Poppins', sans-serif; font-size: 1.8rem; margin-top: 0;">Besoin de sécuriser votre activité ?</h3>
+            <p style="font-size: 1.2rem; color: var(--text-main);">Demandez un audit de votre parc informatique ou un devis sur-mesure.</p>
+            <p style="font-size: 2rem; font-weight: bold; color: white; margin: 25px 0;">📞 05 61 76 22 61</p>
+            <a href="index.html#devis" class="btn-primary">Demander un Devis Professionnel</a>
+        </div>
+
+        <a href="index.html" class="back-link">← Retour à l'accueil</a>
+    </div>
+
+    <mon-footer></mon-footer>
+    <script src="menu.js"></script>
+    <script src="footer.js"></script>
+</body>
+</html>

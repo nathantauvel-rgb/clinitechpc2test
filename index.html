@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Référencement (SEO) -->
+    <meta name="description"
+        content="Clinitech PC : Expert en dépannage informatique, réparation, vente de matériel et maintenance pour particuliers et professionnels à Pins-Justaret.">
+    <meta name="keywords"
+        content="dépannage informatique, réparation PC, vente ordinateur, maintenance entreprise, informaticien, Pins-Justaret, montage PC Gamer">
+
+    <!-- Réseaux Sociaux (Open Graph) -->
+    <meta property="og:title" content="Clinitech PC - Dépannage & Vente Informatique">
+    <meta property="og:description"
+        content="Votre expert informatique à Pins-Justaret. Intervention rapide pour particuliers et professionnels.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.clinitech-pc.fr/index.html">
+    <meta property="og:site_name" content="Clinitech PC">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.clinitech-pc.fr/index.html">
+
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+    <title>Clinitech PC - Dépannage & Vente Informatique à Pins-Justaret</title>
+
+    <!-- Structured Data JSON-LD (LocalBusiness) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ComputerStore",
+      "name": "Clinitech PC",
+      "url": "https://www.clinitech-pc.fr",
+      "telephone": "05 61 76 22 61",
+      "email": "contact@clinitech-pc.fr",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1 avenue de Villate",
+        "addressLocality": "Pins-Justaret",
+        "postalCode": "31860",
+        "addressCountry": "FR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 43.4795,
+        "longitude": 1.3854
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "10:00",
+          "closes": "12:30"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "14:00",
+          "closes": "18:30"
+        }
+      ],
+      "priceRange": "€€",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "43"
+      }
+    }
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;700&display=swap"
+        rel="stylesheet">
+    <!-- Bibliothèque d'icônes FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+        <link rel="stylesheet" href="global.css?v=1">
+    <style>
+        /* --- VARIABLES & RESET --- */
+        
+
+        
+
+        
+
+        
+
+        /* --- HERO SECTION --- */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 100px 50px 0;
+            background: radial-gradient(circle at center, #0a0f1c 0%, #050810 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* --- MODERN BACKGROUND --- */
+        .modern-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: 1; pointer-events: none;
+            overflow: hidden;
+        }
+
+        .glow-orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(120px);
+            opacity: 0.1;
+        }
+
+        
+
+        
+
+        @keyframes floatOrb {
+            0% {
+                transform: translate(0, 0) scale(1);
+            }
+
+            100% {
+                transform: translate(5%, 5%) scale(1.1);
+            }
+        }
+
+        /* --- 3D BACKGROUND SHAPES --- */
+        .shape {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            animation: floatShape 20s infinite linear;
+            z-index: 1;
+        }
+
+        .shape-1 {
+            width: 120px;
+            height: 120px;
+            border-radius: 20px;
+            top: 20%;
+            left: 10%;
+            animation-duration: 25s;
+        }
+
+        .shape-2 {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            bottom: 20%;
+            right: 15%;
+            animation-duration: 18s;
+            animation-direction: reverse;
+        }
+
+        .shape-3 {
+            width: 150px;
+            height: 150px;
+            border-radius: 30px;
+            top: 60%;
+            left: 45%;
+            animation-duration: 30s;
+            background: rgba(59, 130, 246, 0.03);
+        }
+
+        @keyframes floatShape {
+            0% {
+                transform: translateY(0) rotateX(0deg) rotateY(0deg) rotateZ(0deg) scale(1);
+            }
+
+            50% {
+                transform: translateY(-40px) rotateX(180deg) rotateY(90deg) rotateZ(180deg) scale(1.1);
+            }
+
+                transform: translateY(0) rotateX(360deg) rotateY(180deg) rotateZ(360deg) scale(1);
+            }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1200px;
+            width: 100%;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .hero-text {
+            flex: 1;
+            min-width: 300px;
+            position: relative;
+            z-index: 50;
+            pointer-events: auto;
+        }
+
+        .hero-text h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            color: var(--text-main);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(59, 130, 246, 0.3);
+        }
+
+        .hero-text h1 span.tech-primary {
+            color: var(--tech-primary);
+        }
+
+        .hero-text h1 span.tech-secondary {
+            color: var(--tech-secondary);
+        }
+
+        .hero-text p {
+            font-size: 1.25rem;
+            max-width: 800px;
+            margin-bottom: 40px;
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        .hero-text .hero-buttons {
+            display: flex;
+            gap: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .hero-content {
+                text-align: center;
+                justify-content: center;
+            }
+
+            .hero-text h1,
+            .hero-text p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero-text .hero-buttons {
+                justify-content: center;
+            }
+        }
+
+        .btn-primary {
+            background: linear-gradient(90deg, var(--tech-primary), var(--tech-secondary));
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.1rem;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            text-transform: uppercase;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 4px 12px rgba(59, 130, 246, 0.2);
+        }
+
+        .btn-primary:hover {
+            box-shadow: 0 6px 16px rgba(59, 130, 246, 0.3);
+            transform: translateY(-2px);
+        }
+
+        /* --- LAPTOP ANIMATION --- */
+        .hero-visual {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-width: 300px;
+        pointer-events: none;
+        }
+
+        /* Pure CSS 3D Laptop */
+        .css-laptop-container {
+            perspective: 1200px;
+            width: 100%;
+            height: 400px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 5;
+        pointer-events: none;
+        }
+
+        .css-laptop {
+            position: relative;
+            width: 280px;
+            height: 200px;
+            transform-style: preserve-3d;
+            animation: rotateLaptop 12s infinite linear;
+        }
+
+        @keyframes rotateLaptop {
+            0% {
+                transform: rotateX(-15deg) rotateY(0deg);
+            }
+
+            100% {
+                transform: rotateX(-15deg) rotateY(360deg);
+            }
+        }
+
+        /* Base (Clavier et pavé tactile) */
+        .laptop-base {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 280px;
+            height: 180px;
+            background: #1e293b;
+            transform-style: preserve-3d;
+            transform-origin: top center;
+            transform: rotateX(90deg);
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            box-shadow: inset 0 0 15px rgba(0, 0, 0, 0.8);
+        }
+
+        .laptop-base::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #0f172a;
+            transform: translateZ(-10px);
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(59, 130, 246, 0.4);
+        }
+
+        .keyboard {
+            width: 250px;
+            height: 80px;
+            background: #0f172a;
+            margin-top: 15px;
+            border-radius: 4px;
+            box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.9);
+            background-image:
+                linear-gradient(90deg, rgba(30, 41, 59, 0.8) 2px, transparent 2px),
+                linear-gradient(0deg, rgba(30, 41, 59, 0.8) 2px, transparent 2px);
+            background-size: 14px 14px;
+            background-position: center;
+            transform: translateZ(1px);
+        }
+
+        .trackpad {
+            width: 80px;
+            height: 45px;
+            background: #0f172a;
+            margin-top: 12px;
+            border-radius: 4px;
+            box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.8);
+            transform: translateZ(1px);
+        }
+
+        /* Écran */
+        .laptop-screen-container {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 280px;
+            height: 190px;
+            transform-origin: bottom center;
+            transform: rotateX(-10deg);
+            transform-style: preserve-3d;
+        }
+
+        .laptop-screen {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #050810;
+            border: 8px solid #0f172a;
+            border-bottom-width: 15px;
+            border-radius: 10px;
+            box-sizing: border-box;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: inset 0 0 30px rgba(59, 130, 246, 0.3);
+            transform: translateZ(2px);
+            overflow: hidden;
+        }
+
+        .screen-content {
+            position: relative;
+            z-index: 2;
+            color: #f8fafc;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            text-shadow: 0 0 10px #3b82f6, 0 0 20px #3b82f6;
+            animation: pulseLogo 2s infinite alternate;
+        }
+
+        .laptop-screen::before {
+            content: '</>';
+            position: absolute;
+            color: rgba(59, 130, 246, 0.15);
+            font-family: monospace;
+            font-size: 6rem;
+            font-weight: bold;
+            z-index: 1;
+        }
+
+        @keyframes pulseLogo {
+            0% {
+                opacity: 0.8;
+                text-shadow: 0 0 5px #3b82f6;
+            }
+
+            100% {
+                opacity: 1;
+                text-shadow: 0 0 15px #3b82f6, 0 0 30px #6366f1;
+            }
+        }
+
+        .laptop-screen-back {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #1e293b, #0a0f1c);
+            border-radius: 10px;
+            transform: translateZ(-3px) rotateY(180deg);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 1px solid #334155;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+        }
+
+        .laptop-screen-back::after {
+            content: 'Clinitech PC';
+            color: #334155;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: 1.5rem;
+            transform: rotateZ(-15deg);
+        }
+
+        /* --- SERVICES SECTION --- */
+        .services {
+            padding: 100px 50px;
+            text-align: center;
+        }
+
+        .services h2 {
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: var(--text-main);
+            text-transform: uppercase;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            backdrop-filter: blur(10px);
+            border-radius: 8px;
+            padding: 40px 20px;
+            transition: 0.3s;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border-color: var(--tech-primary);
+        }
+
+        .card h3 {
+            font-size: 1.25rem;
+            color: var(--text-main);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .card h3::before {
+            content: '</>';
+            color: var(--tech-primary);
+            margin-right: 10px;
+            font-size: 1.1rem;
+            font-family: monospace;
+            font-weight: bold;
+        }
+
+        .card:nth-child(even) h3::before {
+            color: var(--tech-secondary);
+        }
+
+        .card p {
+            font-size: 1rem;
+            color: var(--text-light);
+            line-height: 1.5;
+        }
+
+        /* --- TESTIMONIALS (AVIS CLIENTS) --- */
+        .testimonials {
+            padding: 80px 50px;
+            background: radial-gradient(circle at center, #0a0f1c 0%, #050810 100%);
+            text-align: center;
+        }
+
+        .testimonials h2 {
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: var(--text-main);
+            text-transform: uppercase;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .testimonial-card {
+            background: rgba(15, 23, 42, 0.4);
+            border: 1px solid #1e293b;
+            border-radius: 12px;
+            padding: 30px;
+            text-align: left;
+            position: relative;
+            transition: 0.3s;
+        }
+
+        .testimonial-card:hover {
+            border-color: var(--tech-primary);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(59, 130, 246, 0.1);
+        }
+
+        .stars {
+            color: #eab308;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+            letter-spacing: 2px;
+        }
+
+        .testimonial-text {
+            color: var(--text-light);
+            font-size: 1.05rem;
+            line-height: 1.6;
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+
+        .testimonial-author {
+            font-weight: bold;
+            color: white;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .testimonial-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 2rem;
+            color: rgba(59, 130, 246, 0.1);
+        }
+
+        .google-badge {
+            display: flex;
+            align-items: center;
+            padding: 6px 12px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 30px;
+            box-shadow: inset 0 0 10px rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(5px);
+        }
+
+        /* --- CARROUSEL D'AVIS --- */
+        .carousel-wrapper {
+            position: relative;
+            max-width: 1200px;
+            margin: 0 auto;
+            overflow: hidden;
+            mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+            -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+        }
+
+        .carousel-track {
+            display: flex;
+            gap: 25px;
+            width: max-content;
+            animation: scroll 40s linear infinite;
+        }
+
+        .carousel-track:hover {
+            animation-play-state: paused;
+        }
+
+        .carousel-card {
+            width: 380px;
+            flex-shrink: 0;
+            white-space: normal;
+            display: flex;
+            flex-direction: column;
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            padding: 35px;
+            position: relative;
+            transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+        }
+
+        .carousel-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(59, 130, 246, 0.5);
+            box-shadow: 0 15px 35px rgba(59, 130, 246, 0.15), inset 0 0 20px rgba(59, 130, 246, 0.05);
+            z-index: 10;
+        }
+
+
+
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(calc(-50% - 15px)); }
+        }
+
+        /* --- TARIFS --- */
+        .price-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            /* 320px force 3 colonnes symétriques */
+            gap: 30px;
+            margin-bottom: 50px;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .price-item {
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 25px 20px;
+            text-align: center;
+            transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+        }
+
+        .price-item:hover {
+            border-color: var(--tech-primary);
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 15px 30px rgba(59, 130, 246, 0.2), inset 0 0 20px rgba(59, 130, 246, 0.1);
+        }
+
+        .price-item h4 {
+            color: white;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.1rem;
+            margin: 0 0 15px 0;
+            line-height: 1.4;
+        }
+
+        .price-item .price {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--tech-primary);
+            font-family: 'Poppins', sans-serif;
+            margin-top: auto;
+        }
+
+        .price-item .price span {
+            font-size: 1rem;
+            color: var(--text-light);
+            font-weight: 400;
+        }
+
+        .price-item-highlight {
+            border-color: var(--tech-primary);
+            background: linear-gradient(180deg, rgba(59, 130, 246, 0.1) 0%, rgba(15, 23, 42, 0.6) 100%);
+            box-shadow: 0 0 20px rgba(59, 130, 246, 0.2);
+        }
+
+        /* --- DEVIS / CONTACT FORM --- */
+        .contact-section {
+            padding: 80px 50px;
+            background: #080c17;
+            text-align: center;
+        }
+
+        .contact-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            color: var(--text-main);
+            text-transform: uppercase;
+        }
+
+        .devis-form {
+            max-width: 600px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 12px;
+            border: 1px solid var(--card-border);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+            text-align: left;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 15px;
+            background: rgba(15, 23, 42, 0.6);
+            border: 1px solid #334155;
+            border-radius: 6px;
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            transition: 0.3s;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--tech-primary);
+            box-shadow: 0 0 10px rgba(59, 130, 246, 0.2);
+        }
+
+        .form-control::placeholder {
+            color: #64748b;
+        }
+
+        select.form-control {
+            appearance: none;
+            cursor: pointer;
+        }
+
+        select.form-control option {
+            background: #0f172a;
+            color: white;
+        }
+
+        /* --- RESPONSIVE MOBILE --- */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 120px 20px 50px;
+                flex-direction: column;
+            }
+
+            .hero-text h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero-text p {
+                font-size: 1rem;
+            }
+
+            .css-laptop-container {
+                transform: scale(0.6);
+                height: 250px;
+                margin-top: -20px;
+            }
+
+            .services,
+            .testimonials,
+            .contact-section {
+                padding: 60px 20px;
+            }
+
+            .services h2,
+            .testimonials h2,
+            .contact-section h2 {
+                font-size: 2rem;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            .carousel-card {
+                width: 280px;
+            }
+
+            .devis-form {
+                padding: 25px 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Notre menu importé dynamiquement -->
+    <mon-menu></mon-menu>
+
+    <header class="hero" id="accueil">
+        <div class="modern-bg">
+            <div class="glow-orb orb-1"></div>
+            <div class="glow-orb orb-2"></div>
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Experts en <span class="tech-primary">Dépannage</span><br>& <span
+                        class="tech-secondary">Matériel</span></h1>
+                <p>Vente, réparation et maintenance informatique pour Particuliers et Professionnels à Pins-Justaret.
+                    Spécialiste PC Gamer, PAO, DAO et VAO.</p>
+                <div class="hero-buttons">
+                    <a href="#services" class="btn-primary" style="display:inline-block; text-decoration:none; text-align:center;">Nos Services</a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="css-laptop-container">
+                    <div class="css-laptop">
+                        <div class="laptop-screen-container">
+                            <div class="laptop-screen">
+                                <span class="screen-content">Clinitech PC</span>
+                            </div>
+                            <div class="laptop-screen-back"></div>
+                        </div>
+                        <div class="laptop-base">
+                            <div class="keyboard"></div>
+                            <div class="trackpad"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- TRUST BANNER (DISCRETE MONOCHROME SLIDER) -->
+    <div class="trust-banner">
+        <div class="trust-banner-title">Nos partenaires technologiques de confiance</div>
+        <div class="trust-scroller">
+            <div class="trust-track">
+                <span class="trust-brand brand-intel">intel</span>
+                <span class="trust-brand brand-asus">ASUS</span>
+                <span class="trust-brand brand-nvidia">NVIDIA</span>
+                <span class="trust-brand brand-corsair">CORSAIR</span>
+                <span class="trust-brand brand-amd">AMD</span>
+                <span class="trust-brand brand-windows"><i class="fa-brands fa-windows"></i> Windows</span>
+                <span class="trust-brand brand-msi">MSI</span>
+                <span class="trust-brand brand-gigabyte">GIGABYTE</span>
+                <!-- Duplication for infinite scroll effect -->
+                <span class="trust-brand brand-intel">intel</span>
+                <span class="trust-brand brand-asus">ASUS</span>
+                <span class="trust-brand brand-nvidia">NVIDIA</span>
+                <span class="trust-brand brand-corsair">CORSAIR</span>
+                <span class="trust-brand brand-amd">AMD</span>
+                <span class="trust-brand brand-windows"><i class="fa-brands fa-windows"></i> Windows</span>
+                <span class="trust-brand brand-msi">MSI</span>
+                <span class="trust-brand brand-gigabyte">GIGABYTE</span>
+            </div>
+        </div>
+    </div>
+
+    <section class="services" id="services">
+        <h2>Nos Interventions</h2>
+        <div class="grid">
+            <a href="vente-materiel.html" class="card" style="text-decoration: none;">
+                <h3>Vente de Matériel</h3>
+                <p>PC fixes, ordinateurs portables et matériel informatique adapté à vos besoins.</p>
+            </a>
+            <a href="reparation-pc.html" class="card" style="text-decoration: none;">
+                <h3>Réparation PC</h3>
+                <p>Diagnostic et réparation rapide pour ordinateurs fixes et portables.</p>
+            </a>
+            <a href="maintenance-pro.html" class="card" style="text-decoration: none;">
+                <h3>Maintenance Pro</h3>
+                <p>Maintenance et dépannage dédiés aux professionnels pour garantir votre activité.</p>
+            </a>
+            <a href="intervention-site.html" class="card" style="text-decoration: none;">
+                <h3>Interventions sur Site</h3>
+                <p>Déplacement à domicile ou en entreprise pour résoudre vos problèmes directement.</p>
+            </a>
+            <a href="recuperation-donnees.html" class="card" style="text-decoration: none;">
+                <h3>Récupération Données</h3>
+                <p>Restauration de vos fichiers perdus ou endommagés sur disques durs et supports.</p>
+            </a>
+            <a href="specialiste-perf.html" class="card" style="text-decoration: none;">
+                <h3>Spécialiste Haute Perf'</h3>
+                <p>Montage et optimisation pour PC Gamer, PAO, DAO et VAO. La puissance à l'état pur.</p>
+            </a>
+        </div>
+    </section>
+
+    <section class="services" id="tarifs">
+        <h2>Nos Tarifs</h2>
+        <div class="price-grid" id="index-prices-container" style="padding: 0 20px;">
+            <div style="text-align:center;width:100%;grid-column:1/-1;color:var(--text-light);"><i
+                    class="fa-solid fa-spinner fa-spin"></i> Chargement des tarifs...</div>
+        </div>
+        <div style="text-align: center; margin-top: 30px;">
+            <p style="color: var(--text-light); font-size: 1.1rem;">Consultez la page <a
+                    href="assistance-particuliers.html"
+                    style="color: var(--tech-primary); font-weight: bold; text-decoration: none;">Assistance
+                    Particuliers</a> pour tous les détails.</p>
+        </div>
+    </section>
+
+    <section class="testimonials" id="avis">
+        <h2>Ce que pensent nos clients</h2>
+        <div class="carousel-wrapper">
+            <div class="carousel-track" id="reviews-track">
+                <!-- Les avis seront injectés ici par reviews.js -->
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section" id="devis">
+        <h2>Formulaire de Devis / Contact</h2>
+        <form class="devis-form" action="https://formspree.io/f/mgopajod" method="POST">
+            <!-- Redirection après l'envoi du formulaire -->
+            <input type="hidden" name="_next" value="/merci.html">
+            <div class="form-group">
+                <input type="text" name="nom" class="form-control" placeholder="Votre Nom complet" required>
+            </div>
+            <div class="form-group">
+                <input type="tel" name="telephone" class="form-control" placeholder="Votre Numéro de Téléphone"
+                    required>
+            </div>
+            <div class="form-group">
+                <input type="email" name="email" class="form-control" placeholder="Votre Adresse Email" required>
+            </div>
+            <div class="form-group">
+                <select name="type_demande" class="form-control" required>
+                    <option value="" disabled selected>Sélectionnez le type de demande...</option>
+                    <option value="devis">Demande de Devis</option>
+                    <option value="commande">Passer une Commande</option>
+                    <option value="information">Demande d'Informations</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <textarea name="message" class="form-control" rows="5"
+                    placeholder="Détaillez votre besoin ou votre message ici..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary" style="width: 100%;">Envoyer ma demande</button>
+        </form>
+    </section>
+
+    <!-- Notre footer importé dynamiquement -->
+    <mon-footer></mon-footer>
+
+    <script src="reviews.js"></script>
+
+    <script>
+        // Effet d'apparition au scroll pour les cartes de service
+        const cards = document.querySelectorAll('.card');
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = 1;
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1 });
+
+        cards.forEach(card => {
+            card.style.opacity = 0;
+            card.style.transform = 'translateY(50px)';
+            card.style.transition = 'all 0.6s ease-out';
+            observer.observe(card);
+        });
+    </script>
+
+    <!-- Importation du composant menu -->
+    <script src="menu.js"></script>
+    <script src="footer.js"></script>
+    <script src="pricing.js?v=2"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            renderPrices('index-prices-container', 'service');
+        });
+    </script>
+</body>
+
+</html>
